@@ -1,4 +1,4 @@
-# 📝 **Assignment: Joins and Relationships**
+# 📝 **Assignment: Joins and Relationships**  by  elijahwangu
 
 ## 🎯 **Learning Objectives**
 * ➕ Understand and implement **INNER JOIN**, **LEFT JOIN**, and **RIGHT JOIN** in SQL.
